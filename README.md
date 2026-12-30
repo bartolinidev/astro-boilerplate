@@ -1,6 +1,6 @@
-# 💫 Astro + Keystatic Headless CMS Boilerplate
+# **Archived learning experiment, not maintained**
 
-### A production-ready starter with a library of reusable components with a11y features, offering optimal DX by providing template files while retaining many ways to customize UI.
+# 💫 Astro + Keystatic Headless CMS Boilerplate
 
 <br>
 
@@ -9,7 +9,6 @@
 - [Why this boilerplate?](#-why-this-boilerplate)
 - [Getting Started](#-getting-started)
 - [Structure of the boilerplate](#-structure-of-the-boilerplate)
-- [Dependency management \& compatibility](#-dependency-management--compatibility)
 - [Configuration](#️-configuration)
   - [Sitemap integration](#️-sitemap-integration)
   - [Sync Astro content collections with Keystatic UI](#-sync-astro-content-collections-with-keystatic-ui)
@@ -83,14 +82,6 @@ http://localhost:4321/keystatic
 └── package.json
 ```
 
-<br>
-
-## 🤖 Dependency Management & Compatibility
-
-This boilerplate is pre-configured with [Dependabot](https://github.com/dependabot) to keep your project secure and up to date through weekly automated dependency checks.
-
-<br>
-<br>
 <br>
 
 ## ⚙️ Configuration
